@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import { Save, Sparkles, Download, Eye, BarChart3, ArrowLeft } from "lucide-react";
 import Link from "next/link";
 import toast from "react-hot-toast";
+import { useNotificationStore } from "@/store/notificationStore";
 
 export default function ResumeEditorPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = use(params);
@@ -42,7 +43,10 @@ export default function ResumeEditorPage({ params }: { params: Promise<{ id: str
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ content, saveVersion: true }),
       });
-      if (res.ok) toast.success("Resume saved!");
+      if (res.ok) {
+        toast.success("Resume saved!");
+        useNotificationStore.getState().addNotification("Resume Saved", "Your resume has been saved", "💾");
+      }
       else toast.error("Failed to save");
     } catch {
       toast.error("Failed to save");
@@ -68,6 +72,7 @@ export default function ResumeEditorPage({ params }: { params: Promise<{ id: str
         body: JSON.stringify({ atsScore: data.result.score }),
       });
       toast.success(`ATS Score: ${data.result.score}/100`);
+      useNotificationStore.getState().addNotification("ATS Score Generated", `Your resume scored ${data.result.score}/100`, "📊");
     } catch {
       toast.error("Scoring failed");
     } finally {
