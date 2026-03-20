@@ -11,7 +11,7 @@
 
 Build professional resumes and stunning portfolios in minutes — not hours.
 
-[Live Demo](#) · [Report Bug](https://github.com/satyamkumarr/BuildmeAi/issues) · [Request Feature](https://github.com/satyamkumarr/BuildmeAi/issues)
+[Live Demo](#) · [Report Bug](https://github.com/arunavmehta/BuildmeAi/issues) · [Request Feature](https://github.com/arunavmehta/BuildmeAi/issues)
 
 </div>
 
@@ -87,7 +87,7 @@ Make sure you have these installed:
 **1. Clone the repo**
 
 ```bash
-git clone https://github.com/satyamkumarr/BuildmeAi.git
+git clone https://github.com/arunavmehta/BuildmeAi.git
 cd BuildmeAi
 ```
 
@@ -276,11 +276,11 @@ You can use this project for personal or commercial purposes. Just don't claim y
 
 ## Author
 
-**Satyam Kumar**
+**Arunav Mehta**
 
 Built with late nights, chai, and too many Stack Overflow tabs.
 
-- GitHub: [@satyamkumarr](https://github.com/satyamkumarr)
+- GitHub: [@arunavmehta](https://github.com/arunavmehta)
 
 ---
 
