@@ -31,7 +31,7 @@ BuildMe AI is a modern SaaS web app that helps job seekers create ATS-optimized 
 
 ## Features
 
-| Feature | Description |
+| Feature | Description 
 |---------|-------------|
 | **Resume Builder** | Step-by-step form — fill fields, pick a template, done |
 | **AI Tools** | Grammar checker, resume rewriter, bullet point enhancer, ATS scorer |
